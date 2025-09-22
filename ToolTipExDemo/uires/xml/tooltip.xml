@@ -1,0 +1,16 @@
+﻿<?xml version="1.0"?>
+<SOUI name="tip" title="tip" width="-1" height="-1" resizable="0" wndType="normal" toolwindow="1" translucent="1">
+	<!--
+	<style>
+		<class name="style_tip" skin="skin_tip_c" colorText="#FFFFFFc0"/>
+	</style>
+	<skin>
+		<button name="skin_tip_c" colorUp="#212629f0" colorDown="#212629f0" colorUpHover="#212629f0" 
+				colorBorderHover="#212629f0" colorDownHover="#212629f0" colorUpPush="#212629f0" colorDownPush="#212629f0"
+				colorUpDisable="#212629f0" colorDownDisable="#212629f0" />
+	</skin>
+	-->
+	<root size="-1,-1" colorBkgnd="#212629f0" class="style_tip" padding="10,10,10,10" layout="vbox">
+		<text name="txt_tip" colorText="#FFFFFFb0" font="face:微软雅黑,size:12" maxWidth="300" multiLines="1"/>
+	</root>
+</SOUI>
